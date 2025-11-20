@@ -1,0 +1,16 @@
+# Dependencies and build artifacts
+node_modules/
+
+# WhatsApp session data (HIGHLY SENSITIVE)
+.wwebjs_auth/
+
+# Puppeteer bundled Chromium snapshots
+**/.local-chromium/
+
+# Local data files
+whatsapp-qr.png
+deals.xlsx
+
+# OS / editor junk
+.DS_Store
+*.log
